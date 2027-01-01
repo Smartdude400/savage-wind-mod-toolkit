@@ -1,0 +1,6 @@
+# Where the C program is hooked into the game. One line per hook:
+#   <function in main.c>  <game routine that is called there>  <place(s) of the call, or all>  [extra arguments]
+# Every named place is a 'bl' instruction that calls the routine. It is pointed at your function instead; your function calls the routine itself if it should still happen.
+# Extra arguments hand on registers of the caller, for example x2=x19 (use argument numbers the routine does not use).
+slot 1
+c_frame   0xe67a14   0xe66df4

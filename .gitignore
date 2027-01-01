@@ -1,0 +1,47 @@
+# ---- made on your computer from your own game: never upload ----
+modkit/cache/
+modkit/bench/
+modkit/backups/
+modkit/combine/
+modkit/studio/drafts/
+# your own mods: give each one a repository of its own
+mods/
+# Blender files: some hold models from the game, and every one holds your Windows user name
+*.blend
+*.blend[0-9]*
+# any game file, wherever it is
+*.pack
+*.sbfres
+*.bfres
+*.sbactorpack
+*.sbeventpack
+*.sbyml
+*.byml
+*.smubin
+*.srsizetable
+*.sbitemico
+*.sstera
+*.bars
+*.sarc
+*.ssarc
+*.sblarc
+*.shksc
+*.hkrb
+*.nso
+*.nsp
+*.xci
+*.keys
+subsdk*
+extracted/
+*.sav
+# ---- private ----
+modkit/settings.json
+modkit/MY_NOTES.md
+.claude/settings.local.json
+.claude/launch.json
+# ---- programs and leftovers ----
+modkit/studio/Mod Studio.exe
+modkit/studio/app/target/
+__pycache__/
+*.pyc
+*.log
