@@ -29,10 +29,6 @@ You need Windows, [Python](https://www.python.org) 3.12 or newer, and Savage Win
 
 Made with it: [Fastback](https://github.com/Smartdude400/botw-fastback-mods), a car and a shrine.
 
-## Before you share a mod
-
-Finished mods hold data from your game, so don't upload them. Share the scripts that make them. `python modkit/kit.py check-upload` looks for game files and your name.
-
 ---
 
 A fan project, not connected to Nintendo. *The Legend of Zelda* and *Breath of the Wild* belong to Nintendo. Banner font: The Wild Breath of Zelda by Chequered Ink.
