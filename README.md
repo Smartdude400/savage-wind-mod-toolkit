@@ -2,6 +2,9 @@
 
 Tools for making *Breath of the Wild* mods with an AI. For game version 1.9.0 in **Savage Wind**, a PC recompilation.
 
+> [!IMPORTANT]
+> **This project was made with AI.** The code, the text and the pictures were made with Claude, an AI, under my direction. I know that and want to be open about it.
+
 There are no game files in here. You need your own copy of the game.
 
 ## What's inside
