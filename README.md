@@ -1,6 +1,6 @@
 ![Breath of the Wild Modkit](docs/images/banner.png)
 
-Tools for making *Breath of the Wild* mods with an AI helper. For game version 1.9.0 in **Savage Wind**, a PC recompilation.
+Tools for making *Breath of the Wild* mods with an AI. For game version 1.9.0 in **Savage Wind**, a PC recompilation.
 
 There are no game files in here. You need your own copy of the game.
 
