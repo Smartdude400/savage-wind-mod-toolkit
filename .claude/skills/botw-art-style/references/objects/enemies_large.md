@@ -1,4 +1,6 @@
 # Large enemies and bosses
+> Part "Living things": before you build, read all 4 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 ## What makes them recognisable
 Each is a landmark that moves: a hill that stands up, a whale in the sand, a horseman of beast and man. One clear weak spot (eye, ore, back) you can see and reach. They are visible from 100 m, so big simple masses and few colours.
 

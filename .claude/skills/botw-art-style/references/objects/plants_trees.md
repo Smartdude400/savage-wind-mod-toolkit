@@ -1,6 +1,8 @@
 # Plants, trees, mushrooms
+> Part "Plants and rocks": before you build, read all 2 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 ## What makes them recognisable
-Few, large leaves in clear layers; a stem with one bend; a crown made of clouds. You should be able to name the plant from its outline and colour at 30 m. Grass, small flowers and leaf litter belong to the ground itself (the game scatters them); you make the plants that stand out.
+Few, large leaves in clear layers; a stem with one bend; a crown made of clouds. You should be able to name the plant from its outline and colour at 30 m. Grass, small flowers and leaf litter belong to the ground itself (the game scatters them, but flowers and ferns not on new land: "Greenery" in `../terrain/composition.md`); you make the plants that stand out.
 
 ## Proportions (metres)
 | Kind | Size |

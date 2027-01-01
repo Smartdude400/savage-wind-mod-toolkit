@@ -1,6 +1,6 @@
 ---
 name: botw-art-style
-description: How things in Breath of the Wild look, measured from the game's own models, map and icons. Use it whenever you make, change or judge a model, texture, material, prop, building, weapon, armour, creature, food, sign, icon, room or level that has to belong in the game (Kakariko/Sheikah, Hateno, stables, Gerudo, Goron, Zora, Rito, Korok, Lurelin, ancient Sheikah technology, shrines inside and out, Hyrule Castle, ruins, Bokoblin camps), or when something "doesn't look like it's from the game".
+description: How things in Breath of the Wild look, measured from the game's own models, map and icons. Use it whenever you make, change or judge a model, texture, material, prop, building, weapon, armour, creature, food, sign, icon, room, level, landscape or terrain (height map, ground paint, beach, hills, cliffs, forest, river, desert, snow, volcano, roads) that has to belong in the game (Kakariko/Sheikah, Hateno, stables, Gerudo, Goron, Zora, Rito, Korok, Lurelin, ancient Sheikah technology, shrines inside and out, Hyrule Castle, ruins, Bokoblin camps), or when something "doesn't look like it's from the game".
 ---
 
 # Making things that look like Breath of the Wild
@@ -16,29 +16,31 @@ You have probably never seen the game's models. Don't go from memory: look at a 
 
 For weapons add `--views face,edge --wide 3 --bright 0.9`; several models as one (an armour set): `Armor_009_Upper+Armor_009_Lower+Armor_009_Head`. The pictures are Nintendo's: keep them under `modkit/cache/refs`.
 
-## Which file to read
-Read this page, then **one** object file, and one region file if the thing stands somewhere. Not more.
+## What to read: whole parts, never pieces
 
-| You make | Read in `references/objects/` |
-|---|---|
-| sword, club, boomerang, rod · claymore, axe, hammer · spear, halberd | `swords.md` · `two_handed.md` · `spears.md` |
-| bow, arrow, quiver · shield · armour, clothes, hats, jewellery for Link | `bows_arrows.md` · `shields.md` · `armour.md` |
-| house, tower, roof · door, window, stairs, ladder · table, chair, bed, shelf | `houses.md` · `doors_windows_stairs.md` · `furniture.md` |
-| sign, stall, shop, notice board · lamp, torch, fireplace · fence, gate, bridge | `signs_shops.md` · `lamps_fire.md` · `fences_gates_bridges.md` |
-| crate, barrel, pot, chest · cart, boat, mill, tool · flag, tent, carpet, rope | `containers.md` · `vehicles_tools.md` · `cloth_flags_rope.md` |
-| food, bottle, dish · tree, flower, mushroom · rock, cliff, ore | `food_dishes.md` · `plants_trees.md` · `rocks_cliffs.md` |
-| statue, monument, grave, ruin · shrine technology, guardian, switch | `statues_ruins.md` · `ancient.md` |
-| small or middle enemy · boss, giant · animal, horse, saddle · person | `enemies_small.md` · `enemies_large.md` · `animals_horses.md` · `villagers.md` |
-| menu icon, map symbol, screen picture | `icons_hud.md` |
-| gauge, meter, prompt, plate, text on the screen | `screens.md` |
+The guide is divided into named parts. **Before you make anything, read every file of every part that touches your job, in full, from the first line to the last. No grep, no head, no cut-off lines, no "I only need the table".** People who read one file and skipped its neighbours built things that were wrong for reasons written in the next file.
 
-| It stands in | Read in `references/regions/` |
-|---|---|
-| anywhere (distances, views, density) | `landscape.md` |
-| a part of the map | `great_plateau` · `central_hyrule` (castle) · `necluda` (Kakariko, Hateno) · `lanayru` (Zora) · `eldin` (Goron) · `akkala` (Tarrey Town) · `great_forest` (Korok) · `hebra_rito` · `tabantha` · `gerudo_highlands` (Yiga) · `gerudo_desert` (town) · `faron_lurelin` · `ancient_places` (towers, labs, shrines from outside) |
-| a shrine room (inside) | `shrines.md`, and to build one also `shrines_building.md`; looking for an example: `shrines_list.md` (all 120) |
+1. Read this page to its end.
+2. Name the parts your job touches. Most jobs touch two or three: a sword = Basics + Items and weapons · a shop in Kakariko = Basics + Buildings and props + Regions · an island = Basics + Terrain + Regions + Plants and rocks · a shrine = Basics + Shrines + Buildings and props.
+3. Read those parts completely. A file longer than one page of your reader is read page after page until its last line.
+4. **Write into your notes or your plan which files you read** ("read in full: ..."), before the first shape. If a file is missing in that list, read it now. Whoever takes over the work checks this list and reads what is missing.
+5. Only then invent, build, and go through the check list at the end of each file you read.
 
-Look things up when needed: colours per culture and material `references/colours.md`; triangle counts, texture sizes, map facts `references/numbers.md`; names of good real models per culture `references/real_models.md`.
+| Part | For | Files, all of them |
+|---|---|---|
+| **Basics** (read with every part) | Colours per people and material, measured sizes and triangle counts, names of good real models | in `references/`: `colours.md` · `numbers.md` · `real_models.md` |
+| **Items and weapons** (anything carried, worn or eaten) | sword, club, axe, hammer, spear, bow, arrow, shield, clothes, hats, jewellery, food, bottles | in `references/objects/`: `swords.md` · `two_handed.md` · `spears.md` · `bows_arrows.md` · `shields.md` · `armour.md` · `food_dishes.md` |
+| **Buildings and props** (anything built, and ancient machines) | house, tower, door, stairs, table, sign, stall, lamp, fence, bridge, crate, chest, cart, boat, tent, rope, statue, grave, ruin, guardian, shrine technology | in `references/objects/`: `houses.md` · `doors_windows_stairs.md` · `furniture.md` · `signs_shops.md` · `lamps_fire.md` · `fences_gates_bridges.md` · `containers.md` · `vehicles_tools.md` · `cloth_flags_rope.md` · `statues_ruins.md` · `ancient.md` |
+| **Living things** (people, animals, monsters) | person, animal, horse, saddle, enemy, boss | in `references/objects/`: `villagers.md` · `animals_horses.md` · `enemies_small.md` · `enemies_large.md` |
+| **Plants and rocks** (single models of trees, flowers, stones) | tree, flower, mushroom, boulder, cliff piece, ore | in `references/objects/`: `plants_trees.md` · `rocks_cliffs.md` |
+| **Menus and screens** (everything on the screen) | menu icon, map symbol, gauge, meter, prompt, plate, text | in `references/objects/`: `icons_hud.md` · `screens.md` |
+| **Shrines** (rooms inside shrines) | shrine room, puzzle room, test chamber | in `references/regions/`: `shrines.md` · `shrines_building.md` · `shrines_list.md` |
+| **Regions** (where in Hyrule it stands) | the look, weather, plants, people of a place | in `references/regions/`: **`landscape.md` and the file of your region** (this pair is the part, not all of them; at a border also the neighbour's file): `great_plateau.md` · `central_hyrule.md` (castle) · `necluda.md` (Kakariko, Hateno) · `lanayru.md` (Zora) · `eldin.md` (Goron) · `akkala.md` (Tarrey Town) · `great_forest.md` (Korok) · `hebra_rito.md` · `tabantha.md` · `gerudo_highlands.md` (Yiga) · `gerudo_desert.md` (town) · `faron_lurelin.md` · `ancient_places.md` (towers, labs, shrines from outside) |
+| **Terrain** (ground, landscape, whole places) | island, beach, hills, cliffs, forest, river, desert, snow, volcano, roads, height map, ground paint | in `references/terrain/`: `overview.md` · `composition.md` · `materials.md` · `coast.md` · `cliffs.md` · `grass_hills.md` · `forest_jungle.md` · `water.md` · `desert_canyon.md` · `snow_volcano.md` · `roads_ruins.md` |
+
+**New piece of the map? Ask first.** Before the first shape, ask the user whether it should **match the land around it or look different on purpose** (wording and what follows from each answer: "Step 0" in `terrain/overview.md`). Before handing it over, do the collision check and the "does it make sense" check in the same file.
+
+Terrain: start with `composition.md`, then `overview.md`; the rest in any order, but all of it. Ancient machines and shrine furniture are in `ancient.md` (Buildings and props).
 
 ## The look in short
 Simple, chunky, readable shapes with a clear silhouette and a slightly wonky, hand-built feel. Few triangles, spent on the outline; surface detail is painted. Colours are muted and rather dark, with one or two small strong accents. The style is not "low poly" (edges are shaded smooth where a thing is round, and textures are rich), not "realistic" (no noise, no fine gloss, no photo texture), and not flat cartoon either. The game adds the cartoon part itself: strong sun, a shadow side in one or two steps, a bright rim, brushy highlights, haze. In sunlight the dark Kakariko wood comes out a warm light brown. **Leave all of that out of your textures.**
@@ -180,7 +182,7 @@ Render yours between three or more real objects (`--lineup` as well) and answer 
 - In the wire picture: same density as the others, no lone detailed knob, no waste on flat sides?
 - Is every part held by a joint this culture uses? Is there one asymmetry, one sign of use?
 - Same pixels per metre as its neighbours? No recognisable noise, no visible repeats?
-- `python refs.py stats <real object>` gives numbers to compare with yours.
+- `python modkit/refs.py stats <real object>` gives numbers to compare with yours.
 
 ## What makes it look "not from the game"
 - Too bright, too clean or too saturated in Blender. The commonest one.

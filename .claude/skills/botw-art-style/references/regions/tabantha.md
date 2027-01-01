@@ -1,4 +1,6 @@
 # Tabantha and the canyon rim
+> Part "Regions": before you build, read `landscape.md` and the file of your region in full (at a border also the neighbour's). Rule and list: `SKILL.md`.
+
 **Feeling**: dry, bright, wide plateaus split by a bottomless canyon. Wind is the ruler here.
 
 **Where**: x -4,000 to -1,700, z -2,200 to 500. 3.4 km², 105 to 269 m, cliffs to 375, and the Tanagar canyon falling to almost sea level; the steepest walls of the map.

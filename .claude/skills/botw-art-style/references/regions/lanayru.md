@@ -1,4 +1,6 @@
 # Lanayru: the wetlands and Zora's Domain
+> Part "Regions": before you build, read `landscape.md` and the file of your region in full (at a border also the neighbour's). Rule and list: `SKILL.md`.
+
 **Feeling**: water everywhere, first flat and full of reeds, then falling from blue cliffs. The climb is dark and wet, the city at its end shines.
 
 **Where**: x 900 to 5,000, z -1,000 to 1,000. 6.5 km², wetlands 80 to 116 m, mountains to 528.

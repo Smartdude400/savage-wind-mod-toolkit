@@ -1,4 +1,6 @@
 # Real objects worth looking at
+> Part "Basics": before you build, read all 3 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 For `python modkit/refs.py <out folder> <names> --lineup --textures`. More with `refs.py find <words>`. The files spell some names their own way: Sheiker/Shiekah = Sheikah, Fishing = Lurelin, Ichikara = Tarrey Town, StableHostel/StableHoste = stables, Korogu = Korok, Boko = Bokoblin, Mamono = monster, Kokko = Cucco.
 
 | Theme | Names |

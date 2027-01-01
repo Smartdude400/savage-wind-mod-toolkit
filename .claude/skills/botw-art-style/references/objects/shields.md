@@ -1,4 +1,6 @@
 # Shields
+> Part "Items and weapons": before you build, read all 7 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 Measured on 33 models. Look: `refs.py <out> Weapon_Shield_002 ... --views under,face,edge --cols 4 --bright 0.9` ("under" is the front, "face" the back).
 
 ## What makes one recognisable

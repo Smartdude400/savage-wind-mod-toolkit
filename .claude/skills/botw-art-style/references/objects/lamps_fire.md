@@ -1,4 +1,6 @@
 # Lamps, torches, fire
+> Part "Buildings and props": before you build, read all 11 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 ## What makes them recognisable
 A dark hat, a warm belly, a dark foot. The glowing part is a simple plain surface, two thirds of the width, and the frame round it is as thick as an arm. At night a village is read by these lights, so they come in numbers: Kakariko has about 100, Hateno 150, Gerudo Town 180.
 

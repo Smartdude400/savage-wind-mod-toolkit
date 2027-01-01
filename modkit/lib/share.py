@@ -1,6 +1,6 @@
 """A clean copy of the kit for other people: only what is needed, and nothing from the game or about the user."""
 import re,shutil,getpass,json; from pathlib import Path; from paths import *
-TAKE=['GUIDE.md','README.md','addresses.json','kit.py','refs.py','blender_export.py','lib','studio','template','examples','testworld']; LEAVE={'__pycache__','drafts','studio.log','mod'}; EXT={'.rs','.toml','.lock','.ld','.md','.json','.py','.c','.h','.S','.ld','.dll','.js','.html','.txt','.cmd'}
+TAKE=['GUIDE.md','README.md','addresses.json','kit.py','refs.py','blender_export.py','lib','studio','template','examples','testworld']; LEAVE={'__pycache__','drafts','studio.log','mod','target','Mod Studio.exe'}; EXT={'.rs','.toml','.lock','.ld','.md','.json','.py','.c','.h','.S','.ld','.dll','.js','.html','.txt','.cmd'}
 MAGIC=[b'Yaz0',b'SARC',b'BNTX',b'FRES',b'AAMP',b'MsgStdBn',b'YB\2\0',b'BARS',b'FWAV',b'FLYT',b'NSO0',b'RSTB',b'BFEVFL']
 def words():
     """what must not be in it: the user's name and folders, the names of their mods"""

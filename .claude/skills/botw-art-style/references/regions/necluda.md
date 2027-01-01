@@ -1,4 +1,6 @@
 # Necluda: Kakariko, Hateno, Dueling Peaks, Mount Lanayru
+> Part "Regions": before you build, read `landscape.md` and the file of your region in full (at a border also the neighbour's). Rule and list: `SKILL.md`.
+
 **Feeling**: home. Green hills with goats and white rock, a hidden village under cliffs, a farm village above the sea; behind them a holy snow mountain.
 
 **Where**: x 700 to 4,900, z 700 to 3,000. 9.2 km², coast to 447 m, steep (half over 20 degrees).

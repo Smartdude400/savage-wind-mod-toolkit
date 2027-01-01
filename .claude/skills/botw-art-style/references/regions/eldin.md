@@ -1,4 +1,6 @@
 # Eldin and Goron City
+> Part "Regions": before you build, read `landscape.md` and the file of your region in full (at a border also the neighbour's). Rule and list: `SKILL.md`.
+
 **Feeling**: the ground itself burns. Black and rust-red stone, embers in the air, and in the middle the most cheerful, clumsy people of all.
 
 **Where**: x 1,000 to 3,400, z -4,000 to -700. 8.4 km², 217 to 670 m, steep (half over 28 degrees), the volcano above everything.

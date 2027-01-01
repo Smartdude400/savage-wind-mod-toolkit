@@ -29,7 +29,7 @@ def read(d):
         for j in range(ne):
             o=ep+0x28*j; t=d[o+8]; a,b,c=u('3H',o+10); p,q,r=u('3Q',o+16); e=dict(name=EN[j])
             if t==0: e.update(type='action',actor=who(b),do=A[b]['actions'][c],params=par(p),next=to(a))
-            elif t==1: e.update(type='switch',actor=who(b),ask=A[b]['queries'][c],params=par(p),cases={str(u('I',q+16*k)):to(u('H',q+16*k+4)) for k in range(a)})
+            elif t==1: e.update(type='switch',actor=who(b),ask=A[b]['queries'][c],params=par(p),cases={str(u('I',q+8*k)):to(u('H',q+8*k+4)) for k in range(a)})
             elif t==2: e.update(type='fork',join=to(b),branches=[to(u('H',p+2*k)) for k in range(a)])
             elif t==3: e.update(type='join',next=to(a))
             else: e.update(type='flow',flow=s(q),entry=s(r),params=par(p),next=to(a))
@@ -101,7 +101,7 @@ def write(x):
             o=ep+0x28*i; t=e['type']
             if t in('action','switch','flow') and e.get('params') is not None: b.link(o+16,item(e['params']))
             if t=='switch' and e['cases']:
-                b.al(); q=b.at(); [b.put('IHHQ',int(k),to(v),0,0) for k,v in e['cases'].items()]; b.link(o+24,q)
+                b.al(); q=b.at(); [b.put('IHH',int(k),to(v),0) for k,v in e['cases'].items()]; b.link(o+24,q)
             if t=='fork': b.al(); q=b.at(); [b.put('H',to(v)) for v in e['branches']]; b.link(o+16,q); b.al()
             if t=='flow': b.text(o+24,e['flow']); b.text(o+32,e['entry'])
         b.link(h+24,dic([n_['name'] for n_ in N])); b.al(); en=b.at(); b.link(h+32,en); b.d+=bytes(0x20*len(N))

@@ -1,4 +1,6 @@
 # Animals and horses
+> Part "Living things": before you build, read all 4 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 ## What makes them recognisable
 True animals, observed well and then carved with a knife: right proportions, few planes, tufts of fur cut as solid zigzag shapes. Colour in 3 to 5 hard-edged fields, each a little stranger than nature (violet cows, teal goats, blue wolves, wine-red ostriches).
 

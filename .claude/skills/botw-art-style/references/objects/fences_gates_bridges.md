@@ -1,4 +1,6 @@
 # Fences, gates, bridges
+> Part "Buildings and props": before you build, read all 11 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 ## What makes them recognisable
 Posts first: strong uprights that lean a little, few rails between them. Bridges show how they are carried: trestles, piers, ropes. Gates are frames for a view, not doors.
 

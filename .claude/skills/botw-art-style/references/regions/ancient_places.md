@@ -1,4 +1,6 @@
 # Shrines from outside, towers, labs, divine beasts
+> Part "Regions": before you build, read `landscape.md` and the file of your region in full (at a border also the neighbour's). Rule and list: `SKILL.md`.
+
 **Feeling**: somebody very wise and very patient built this, long ago, for exactly one visitor. Outside warm orange or cold blue life in a dark pot; inside a dark blue-green hall, silent and clean, with a riddle.
 
 **Where**: 120 shrine entrances (94 of the plain kind, 26 of a second kind that most likely has to be revealed first), 520 m to the next in the middle, 250 to 830 usual; map towers every 1 to 2 km on heights; four divine beasts; two labs.

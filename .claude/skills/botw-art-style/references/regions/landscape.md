@@ -1,4 +1,6 @@
 # How Hyrule is laid out (read this with any region file)
+> Part "Regions": before you build, read `landscape.md` and the file of your region in full (at a border also the neighbour's). Rule and list: `SKILL.md`.
+
 Counted from the map itself: every placed object of the 80 map squares, the ground's material map, heights, and the game's own area table (fauna, plants, climate).
 
 - **Size**: 10 x 8 km. Coordinates: x grows to the east, z to the south, middle of the map near the castle's south. Height in metres; sea at about 105, Hyrule Field 127 to 214, highest places above 700.
@@ -13,6 +15,8 @@ Counted from the map itself: every placed object of the 80 map squares, the grou
 Ground colours in the files are the painted textures before light. Make things for a place in the colours of its people and let the foot of the object take the ground's colour (moss, sand, snow, soot).
 
 **What is certain**: counts, distances, heights, ground shares, weather, temperatures, tints and fauna lists are read from the game's data. "Feeling", "Out of place" and "New places" are design advice drawn from them, and descriptions of single landmarks are partly general knowledge of the game: check with `kit.py near` before building on a detail.
+
+How to shape and paint ground yourself (height map, materials, grass, water, trees per hectare): `references/terrain/overview.md`.
 
 Files: great_plateau, central_hyrule, necluda (Kakariko, Hateno), lanayru (Zora), eldin (Goron), akkala (Tarrey Town), great_forest (Lost Woods, Korok), hebra_rito, tabantha, gerudo_highlands, gerudo_desert, faron_lurelin, ancient_places (shrines from outside, towers, labs, divine beasts), shrines (inside).
 

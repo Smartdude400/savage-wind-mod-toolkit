@@ -1,4 +1,6 @@
 # One-handed swords, clubs, boomerangs, rods
+> Part "Items and weapons": before you build, read all 7 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 Measured on 55 models. Look: `refs.py <out> Weapon_Sword_001 ... --views face,edge --wide 3 --bright 0.9` (steel is too dark in the neutral pictures).
 
 ## What makes one recognisable

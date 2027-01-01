@@ -1,4 +1,6 @@
 # Villagers and important people
+> Part "Living things": before you build, read all 4 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 Armour and clothes for Link: `armour.md`.
 
 ## What makes them recognisable

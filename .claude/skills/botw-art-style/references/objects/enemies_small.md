@@ -1,4 +1,6 @@
 # Small and middle enemies
+> Part "Living things": before you build, read all 4 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 ## What makes them recognisable
 A funny silhouette with a real threat in it: huge head or belly, long arms, short legs, one horn. Big expressive eyes and ears; they sleep, dance, point and panic, so the body must act. Colour tells strength.
 

@@ -1,4 +1,6 @@
 # Crates, barrels, pots, chests
+> Part "Buildings and props": before you build, read all 11 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 ## What makes them recognisable
 Things to smash, lift and open, so they must be read at once: a cube, a drum, a belly, a box with a lid. Same size in every region, dressed differently. Learn this trick: **one shape, local clothes.**
 

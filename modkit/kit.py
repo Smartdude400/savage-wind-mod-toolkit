@@ -18,6 +18,7 @@ OPEN-ENDED (nothing in the game is off limits)
            apply <mod> [--on M]            puts everything in <mod>/edit into the mod: changed files, new files, new packs; also fills the size table
            usage <word> [file word]        which files anywhere mention this name or text (maps, events, AI, quests ...)
            near <x> <z> [radius] [word]    what stands at a place in Hyrule      heights are in the results; Link's own place: test do "pos"
+           map <mod folder> [x0 z0 x1 z1]  redraws the Sheikah Slate's map where the mod changed the land, water, roads, houses or trees (by itself, or only there)   --on <mod>: built on an installed mod   --whole: everything there anew
            project <folder>                starts a big project: plan, state and decisions that many chats can share
 LINK       link motions <word>                 Link's own motions with this word in their name
            link new <x.blend> [--motions A,B] [--clothes Armor_001_Upper,Armor_001_Lower|none] [--hold Weapon_Sword_001] [--on M]     Link in Blender: real skeleton, clothes, motions, things in his hand
@@ -68,6 +69,7 @@ def main(a):
         import world; R=world.near(float(a[0]),float(a[1]),float(a[2]) if len(a)>2 else 20,(),a[3] if len(a)>3 else ''); print(world.unit(float(a[0]),float(a[1])))
         for d,k,q,o in R[:120]: p=o.get('!Parameters') or {}; print(f"{d:6.1f} m  {k[:3]}  {o['UnitConfigName']:40} at {world.f3(o['Translate'])} turn {world.f3(o['Rotate']) if isinstance(o.get('Rotate'),list) else round(float(o.get('Rotate',0)),2)} {'events/links ' if o.get('LinksToObj') else ''}{json.dumps({x:y for x,y in p.items() if x in('EventFlowName','EventFlowEntryName','DropActor','EquipItem1','IconName','LocationName','DungeonName')},ensure_ascii=False) if p else ''}")
         print(len(R),'objects')
+    elif c=='map': import mapdraw; o=opt(a,'--on'); w=flag(a,'--whole'); mapdraw.run(a[0],tuple(map(float,a[1:5])) if len(a)>4 else None,[paths.MODS/o] if o else [],w)
     elif c=='link': import player; sys.exit(0 if player.run(a,opt) else 1)
     elif c=='project': import project; project.new(Path(a[0]).resolve())
     elif c=='pic':

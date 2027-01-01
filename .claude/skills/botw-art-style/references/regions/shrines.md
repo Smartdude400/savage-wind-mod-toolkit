@@ -1,4 +1,6 @@
 # Inside the shrines: what makes a room a shrine
+> Part "Shrines": before you build, read all 3 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 All 120 shrines of the base game: rooms, placed parts, paint and light settings measured by script, all looked at as pictures of the models; colours and light checked in the running game in two of them (Oman Au solved, Wahgo Katta unsolved). **M** = measured, **G** = seen in the game, **I** = my interpretation. Sizes, paint, light: `shrines_building.md`. Table of all shrines: `shrines_list.md`. The building outside: `ancient_places.md`.
 
 ## The look in one paragraph

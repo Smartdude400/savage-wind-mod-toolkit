@@ -1,4 +1,6 @@
 # Menu icons and screen symbols
+> Part "Menus and screens": before you build, read all 2 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 Measured on the weapon, armour, item and food icons (about 1,300) in `UI/StockItem` and the 927 textures of `__Combined.bntx`. To see one: `kit.py pic UI/StockItem/Weapon_Sword_001.sbitemico * <out>`.
 
 ## Item icons

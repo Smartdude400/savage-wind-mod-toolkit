@@ -1,4 +1,6 @@
 # Bows, arrows, quivers
+> Part "Items and weapons": before you build, read all 7 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 Measured on 27 bows and the arrow bundles. Look: `refs.py <out> Weapon_Bow_001 ... --views face,edge --wide 2.4 --bright 0.9`.
 
 ## What makes one recognisable

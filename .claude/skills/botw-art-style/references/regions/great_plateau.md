@@ -1,4 +1,6 @@
 # Great Plateau
+> Part "Regions": before you build, read `landscape.md` and the file of your region in full (at a border also the neighbour's). Rule and list: `SKILL.md`.
+
 **Feeling**: a quiet high garden cut off from the world, everything the game has in miniature. First freedom: soft green, church bells you can't hear any more, snow in sight.
 
 **Where**: x -1,300 to -500, z 1,500 to 2,250. 0.8 km², 180 to 250 m high on a walled table, snow peak to 357.

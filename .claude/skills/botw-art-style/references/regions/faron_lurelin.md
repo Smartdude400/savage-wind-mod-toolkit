@@ -1,4 +1,6 @@
 # Faron, Lake Hylia, Lurelin
+> Part "Regions": before you build, read `landscape.md` and the file of your region in full (at a border also the neighbour's). Rule and list: `SKILL.md`.
+
 **Feeling**: warm rain, drums of thunder, huge leaves; ruins swallowed whole. At the end a white beach and people who laugh.
 
 **Where**: x -900 to 3,900, z 2,300 to 4,000. 7.8 km², 102 to 227 m, to 363, many waterfalls, long coast.

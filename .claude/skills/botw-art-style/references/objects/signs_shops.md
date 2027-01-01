@@ -1,4 +1,6 @@
 # Signs, stalls, shops, notice boards
+> Part "Buildings and props": before you build, read all 11 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 ## What makes them recognisable
 A sign is one plain picture as large as a chest, with its own little roof or frame. The pictures are the same everywhere, only the drawing hand changes: **crescent moon = inn, jar or bottle = general store or medicine, shirt = clothes, carrot = food, arrow or bow = archery**. Real words never matter.
 

@@ -1,4 +1,6 @@
 # Colours of the painted textures
+> Part "Basics": before you build, read all 3 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 Read from the colour textures themselves (sRGB, before the game's light), most common first. Aim near them, mix between them, don't copy one flat value over a whole object. The game's sun makes all of it much brighter and warmer.
 
 ## Whole objects, per theme (everything in the theme together)

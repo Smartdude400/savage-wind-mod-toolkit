@@ -1,7 +1,9 @@
 # Gerudo Highlands
+> Part "Regions": before you build, read `landscape.md` and the file of your region in full (at a border also the neighbour's). Rule and list: `SKILL.md`.
+
 **Feeling**: a second world above the desert: orange walls, then thin snow, silence, huge things left behind.
 
-**Where**: x -4,900 to -900 around the desert, z 300 to 3,700. 7.8 km², 248 to 537 m, peaks at 776, the highest of the map.
+**Where**: x -4,900 to -900 around the desert, z 300 to 3,700. 7.8 km², 248 to 537 m, peaks near 800, as high as the rim of the volcano in Eldin.
 **Ground**: ochre and yellow rock `#826F4E` `#85663A` (43 %), snow `#959494` (29), light orange `#B09466` (14), pink-red layers `#81554E` (5).
 **Weather**: southern plateaus 95 % blue, 35 degrees by day, 14 at night; the north snows 75 % of the time, 0 to -16. Tint warm white (1.33, 1.35, 1.22) below, pale green-blue (.87, 1.16, 1.1) in the snow.
 **Trees and plants**: nearly none (57 per km²): snowberry trees, low branches, a few baobabs; many low bushes (3,000), junipers grey, yellow and red, cactus and snow agave.

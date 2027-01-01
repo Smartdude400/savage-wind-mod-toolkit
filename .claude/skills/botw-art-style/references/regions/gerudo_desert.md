@@ -1,4 +1,6 @@
 # Gerudo Desert and Gerudo Town
+> Part "Regions": before you build, read `landscape.md` and the file of your region in full (at a border also the neighbour's). Rule and list: `SKILL.md`.
+
 **Feeling**: an ocean of sand with a jewel box in it. By day blinding, by night cold and blue; people meet where there is water and shade.
 
 **Where**: x -5,000 to -2,300, z 2,200 to 4,000. 5.1 km², 113 to 147 m, the flattest land of all (half under 7 degrees), ringed by cliffs.

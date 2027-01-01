@@ -1,4 +1,6 @@
 # Great Hyrule Forest, Lost Woods, Korok Forest
+> Part "Regions": before you build, read `landscape.md` and the file of your region in full (at a border also the neighbour's). Rule and list: `SKILL.md`.
+
 **Feeling**: a ring of rust-coloured, empty land around a dark wood that watches you, and inside it a warm green nursery. Fear first, then wonder.
 
 **Where**: x -900 to 1,500, z -3,900 to -1,400. 4.7 km², 177 to 280 m, surrounded by a moat-like chasm and lake.

@@ -10,7 +10,7 @@ def notes():
     return f
 def run(a):
     bad=0; say=lambda ok,t,h='':(print(('ok      ' if ok else 'MISSING ')+t+('' if ok else '\n        '+h)),ok)[1]
-    for m,n in(('numpy','numpy'),('PIL','pillow'),('capstone','capstone')): bad+=not say(importlib.util.find_spec(m) is not None,f'Python package {n}',f'python -m pip install {n}')
+    for m,n in(('numpy','numpy'),('scipy','scipy'),('PIL','pillow'),('capstone','capstone')): bad+=not say(importlib.util.find_spec(m) is not None,f'Python package {n}',f'python -m pip install {n}')
     g=Path(a[0]).resolve() if a else next(iter(candidates()),None); g=g if g and (g/'savagewind.exe').exists() else (g/'Savage Wind' if g and (g/'Savage Wind/savagewind.exe').exists() else None)
     if not say(g is not None,f'Savage Wind{": "+str(g) if g else ""}','give its folder: python kit.py setup "C:/path/to/Savage Wind"'): return False
     r,x=g/'extracted/romfs',g/'extracted/exefs/main'; bad+=not say((r/'Actor/ActorInfo.product.sbyml').exists(),'your unpacked game files (extracted/romfs)','start Savage Wind once and let it unpack your own copy of the game')

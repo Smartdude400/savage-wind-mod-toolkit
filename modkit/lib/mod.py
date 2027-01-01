@@ -4,7 +4,8 @@ CODE='romfs/savagewind-code/1.9.0'
 # places for C programs, so that several mods can run at once: number -> (free space in the program for the stepping stones, its end, table, module number)
 SLOTS={5:(0x15a1c68,0x15a1c80,0x1e97c00,6),                                   # 5: room for two short hooks; used by the test world
        3:(0x15a1e80,0x15a1f00,0x1e97b00,5),                                   # 3: the second half of what was slot 1's room, short ones as in 5, for up to ten hooks
-       1:(0x15a1e00,0x15a1e80,0x1e97e00,8),2:(0x15a1f00,0x15a2000,0x1e97d00,7),9:(0x15a1c80,0x15a1e00,0x1e97f00,9)}
+       1:(0x15a1e00,0x15a1e80,0x1e97e00,8),2:(0x15a1f00,0x15a2000,0x1e97d00,7),9:(0x15a1c80,0x15a1de8,0x1e97f00,9),
+       4:(0x15a1de8,0x15a1e00,0x1e97a00,4)}                                    # 4: room for one or two short hooks (what slot 9 did not use); use 'many' for more places
 def new(M,code=False):
     assert not M.exists(),f'{M} exists already'; shutil.copytree(KIT/'template',M); (M/'romfs').mkdir(exist_ok=True); p=M/'info.json'; p.write_text(p.read_text().replace('NAME',M.name))
     if not code: shutil.rmtree(M/'source')
@@ -17,6 +18,8 @@ def hooks(M):
         if l[0]=='slot': slot=int(l[1]); continue
         if l[0]=='word':                                       # word <address> <old> <new>: one instruction changed, for checks that no call can catch
             a,old,new=C.addr(l[1]),int(l[2],16),int(l[3],16); assert C.word(a)==old,f'word {a:x}: the game has {C.word(a):08x} there, not {old:08x}'; W.append((a,[new])); continue
+        if l[0]=='many':                                       # many <name> <routine>@<place,place> ... [x5=x30]: one function for calls of different routines; x30 (where it was called from) tells which
+            q=[x.split('@') for x in l[2:] if '@' in x]; H.append((l[1],[C.addr(f) for f,a in q for _ in a.split(',')],[C.addr(x) for f,a in q for x in a.split(',')],[x for x in l[2:] if '@' not in x])); continue
         f=C.addr(l[1]); at=[C.addr(x) for x in l[2].split(',')] if l[2]!='all' else [a for a in C.calls(f) if C.word(a)>>26==0x25]; H.append((l[0],f,at,l[3:]))
     return slot,H,W
 def build(M):
@@ -29,10 +32,10 @@ def build(M):
     r=subprocess.run([str(Z),*'cc -target aarch64-linux-musl -mcpu=cortex_a57 -O2 -fPIC -shared -nostdlib -ffreestanding -fno-stack-protector -fno-sanitize=all -fno-exceptions -fno-asynchronous-unwind-tables -fvisibility=hidden -Wall -Wno-unused-function -Wl,--hash-style=both'.split(),'-Wl,-T,'+(LIB/'link.ld').as_posix(),'-include',str(B/'place.h'),'-I',str(LIB),'-o',str(B/'m.elf'),str(B/'head.S'),str(B/'table.c'),*map(str,sorted((M/'source').glob('*.c')))],cwd=B,env=e,capture_output=True,text=True)
     if r.returncode: raise SystemExit('does not compile:\n'+r.stderr[-3000:])
     if r.stderr.strip(): print(r.stderr[-1500:])
-    out=list(W); body=[]; a=cave; short=slot in(3,5) or 20*len(H)>end-cave          # short stepping stones do not look whether the program is there; only where the room is small
+    out=list(W); body=[]; a=cave; short=slot in(3,4,5) or 20*len(H)>end-cave          # short stepping stones do not look whether the program is there; only where the room is small
     for i,(n,f,at,ex) in enumerate(H):
         assert at,f'{n}: nobody calls {f:x}'
-        for x in at: assert C.word(x)==bl(x,f),f'{n}: at {x:x} there is no call of {f:x} (kit.py dis {x:x} 1)'; out.append((x,[bl(x,a)]))
+        for x,f in zip(at,f if isinstance(f,list) else [f]*len(at)): assert C.word(x)==bl(x,f),f'{n}: at {x:x} there is no call of {f:x} (kit.py dis {x:x} 1)'; out.append((x,[bl(x,a)]))
         o=box+8*i; g=(o>>12)-(a>>12); w=[0x90000010|(g&3)<<29|(g>>2&0x7ffff)<<5,0xf9400210|(o&0xfff)//8<<10,0xb4000050,0xd61f0200,0x14000000|((f-a-16)//4&0x3ffffff)]; w=[w[0],w[1],w[3]] if short else w; body+=w; a+=4*len(w)      # load the function from the table; if the module is missing, go to the game's own routine
     assert a<=end,f'too many hooks for slot {slot}: {len(H)}, at most {(end-cave)//12}'; assert not any(C.I[cave:end]); out.append((cave,body)); D=M/CODE; shutil.rmtree(D,ignore_errors=True); D.mkdir(parents=True)
     (D/f'subsdk{sub}').write_bytes(make((B/'m.elf').read_bytes())); (D/'patches.txt').write_text(''.join(f'{C.BUILD} {x:x} {b"".join(struct.pack("<I",w) for w in ws).hex()}\n' for x,ws in out),newline='\n'); print(f'built: {len(H)} hooks, {sum(len(x[2]) for x in H)} places, slot {slot} (subsdk{sub})')

@@ -1,4 +1,6 @@
 # Houses, roofs, towers
+> Part "Buildings and props": before you build, read all 11 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 Look: `refs.py <out> TwnObj_Village_SheikerHouse_A_01 TwnObj_Village_HatenoHouse_A_S_01 ... --lineup`.
 
 ## What makes one recognisable

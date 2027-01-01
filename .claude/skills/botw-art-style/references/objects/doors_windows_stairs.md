@@ -1,4 +1,6 @@
 # Doors, windows, stairs, ladders
+> Part "Buildings and props": before you build, read all 11 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 ## What makes them recognisable
 A slab you believe is heavy: five or six wide boards held by two cross bars, with a big simple handle. Windows are small and deep. Stairs are few, thick steps you can see through.
 

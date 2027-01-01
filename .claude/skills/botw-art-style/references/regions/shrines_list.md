@@ -1,4 +1,6 @@
 # All 120 shrines in one table
+> Part "Shrines": before you build, read all 3 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 Number = `DungeonNNN` in the files. **Hall**: S 68 x 68 x 34 m, tall 68 x 68 x 64, long 188 x 68, giant 168 x 168; "pit" = no floor. **Way**: metres from lift to monk in the plan, and up or down. **Goal**: seen from the lift through the fixed walls (gates and other movable things not counted). **Levels**: heights where something stands, and metres between lowest and highest. **Parts**: placed building pieces. Numbers measured, remarks from pictures. Explained in `shrines.md`.
 
 ## Riddle rooms, all different

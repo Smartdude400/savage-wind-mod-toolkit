@@ -1,4 +1,6 @@
 # Food, ingredients, dishes, bottles
+> Part "Items and weapons": before you build, read all 7 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 ## What makes it recognisable
 Bigger than life, one idea, one clean colour with a soft gradient. Food may be more saturated than anything else in the world, because the player must spot it from 20 m.
 

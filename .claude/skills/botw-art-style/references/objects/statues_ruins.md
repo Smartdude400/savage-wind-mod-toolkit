@@ -1,4 +1,6 @@
 # Statues, shrines, graves, ruins
+> Part "Buildings and props": before you build, read all 11 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 ## What makes them recognisable
 Heavy simple bodies, details worn away as if by many hands: folded arms, a hint of a face, one symbol. Ruins are large clean shapes with large pieces missing. The world is a hundred years after its end, so stone is mossy and green things win.
 

@@ -1,4 +1,6 @@
 # On-screen display: gauges, plates, prompts, text
+> Part "Menus and screens": before you build, read all 2 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 Measured on all 331 layouts of `Common.sblarc` (3,525 picture panes, 728 text panes), their 1,291 animations, about 100 of the textures by eye, and the pictures in `modkit/bench/shots` (1280 x 720, so 1 unit = 1 pixel). (L) = from a layout or texture, (S) = measured in a screenshot, (I) = only inferred. Symbols themselves: `icons_hud.md`.
 
 ## Read this first: colours and opacity are mixed in linear light

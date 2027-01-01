@@ -1,4 +1,6 @@
 # Two-handed weapons: claymores, axes, hammers, great clubs
+> Part "Items and weapons": before you build, read all 7 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 Measured on 42 models. Look: `refs.py <out> Weapon_Lsword_002 ... --views face,edge --wide 3 --bright 0.9`.
 
 ## What makes one recognisable

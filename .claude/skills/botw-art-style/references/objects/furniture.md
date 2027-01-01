@@ -1,4 +1,6 @@
 # Furniture and beds
+> Part "Buildings and props": before you build, read all 11 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 ## What makes it recognisable
 Furniture is small architecture: thick, low, broad, made from few pieces. Seats are half a metre high, tables below hip height but long, beds as wide as they are for two.
 

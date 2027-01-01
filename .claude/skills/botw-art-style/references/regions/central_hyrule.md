@@ -1,4 +1,6 @@
 # Central Hyrule, the castle, the hills to the west
+> Part "Regions": before you build, read `landscape.md` and the file of your region in full (at a border also the neighbour's). Rule and list: `SKILL.md`.
+
 **Feeling**: a wide green battlefield where grass has grown over everything, with a black castle always in sight. Beautiful in the distance, sad when you come near.
 
 **Where**: x -2,700 to 1,300, z -1,800 to 2,000. 11.4 km², fields 127 to 214 m, the plain itself nearly flat (half under 11 degrees), castle rock to 350.

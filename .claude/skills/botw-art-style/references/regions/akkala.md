@@ -1,4 +1,6 @@
 # Akkala and Tarrey Town
+> Part "Regions": before you build, read `landscape.md` and the file of your region in full (at a border also the neighbour's). Rule and list: `SKILL.md`.
+
 **Feeling**: autumn that never ends, the far corner of the kingdom, melancholy with a warm heart. Orange trees over grey sea, a lost war, and one new town.
 
 **Where**: x 3,000 to 4,950, z -4,000 to -1,000. 4.7 km², 105 to 257 m, to 389, coast cliffs and a spiral peninsula.

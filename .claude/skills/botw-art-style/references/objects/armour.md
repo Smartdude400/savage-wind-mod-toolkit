@@ -1,4 +1,6 @@
 # Armour, clothing, headwear
+> Part "Items and weapons": before you build, read all 7 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 Studied on 26 whole sets and 53 headpieces. Look: `refs.py <out> Armor_020_Head+Armor_020_Upper+Armor_020_Lower --views face,side,flat --bright 0.6`. Hair, skin and dyeable parts come out white or grey in those pictures.
 
 ## What makes one recognisable

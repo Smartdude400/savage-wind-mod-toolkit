@@ -1,4 +1,6 @@
 # Cloth, flags, tents, rope
+> Part "Buildings and props": before you build, read all 11 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 ## What makes them recognisable
 Cloth is heavy, hand-woven, never clean at the edge. It hangs from a pole by loops or lies tied over something, always shows two or three big folds and a torn or fringed border. Signs on it are large and few.
 

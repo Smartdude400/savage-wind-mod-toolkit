@@ -1,4 +1,6 @@
 # Building a shrine room: sizes, blocks, paint, light
+> Part "Shrines": before you build, read all 3 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 Measured in the files of all 120 shrines (`DgnMrgPrt_DungeonNNN` is the finished room, `DgnObj_Hrl_*` in the map are the single parts it was put together from). Ideas and composition: `shrines.md`.
 
 ## Halls

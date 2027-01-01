@@ -1,4 +1,6 @@
 # Hebra mountains and Rito Village
+> Part "Regions": before you build, read `landscape.md` and the file of your region in full (at a border also the neighbour's). Rule and list: `SKILL.md`.
+
 **Feeling**: thin air and long white slopes made for flying and sliding; loneliness. Then a stone finger with bird cages, music and warm wool.
 
 **Where**: x -5,000 to -1,000, z -4,000 to -1,500. 10.1 km², foothills 24 (sea side) to 424, peaks over 650.

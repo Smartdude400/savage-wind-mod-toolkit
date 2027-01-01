@@ -1,4 +1,6 @@
 # Carts, boats, machines of daily life, tools
+> Part "Buildings and props": before you build, read all 11 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 ## What makes them recognisable
 Useful, repaired, oversized. Wheels with fat spokes, handles long enough for two hands, one funny or caring detail (a fish-tail stern, a scarecrow with a straw hat and gloves).
 

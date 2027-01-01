@@ -1,4 +1,6 @@
 # Measured numbers
+> Part "Basics": before you build, read all 3 files of it in full, not only this one. Rule and list: `SKILL.md`.
+
 From 1,185 models of game version 1.9.0 (Switch files) with `refs.py stats`. Triples are "low / typical / high" (10th, 50th, 90th percentile). Up to 90 models per theme, picked at random, broken pieces and far-away versions left out.
 
 | Theme | Triangles | Longest side, m | Triangles per m² | Middle edge, cm | Pixels per m | Value (dark/mid/bright) | Saturation |
