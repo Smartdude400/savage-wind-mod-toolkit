@@ -1,4 +1,4 @@
-![Breath of the Wild Modkit](docs/images/banner.png)
+![Savage Wind Mod Toolkit](docs/images/banner.png)
 
 Tools for making *Breath of the Wild* mods with an AI. For game version 1.9.0 in **Savage Wind**, a PC recompilation.
 
@@ -27,7 +27,7 @@ You need Windows, [Python](https://www.python.org) 3.12 or newer, and Savage Win
 
 `python modkit/kit.py help` lists all commands. `Mod Studio.cmd` opens the window. It runs in the browser, unless you build it as a program with Rust (`modkit/studio/app/build.cmd`).
 
-Made with it: [Fastback](https://github.com/Smartdude400/botw-fastback-mods), a car and a shrine.
+Made with it: [Fastback](https://github.com/Smartdude400/fastback), a car and a shrine.
 
 ---
 
